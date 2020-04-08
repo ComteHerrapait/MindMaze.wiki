@@ -1,8 +1,7 @@
 # **MindMaze**
 
-## Authors
-Léon Delcroix & Hugo Frigard
-Students in Telecom Saint Etienne
+## Fait par :
+Léon Delcroix & Hugo Frigard, étudiants à Telecom Saint Etienne.
 
 ## Presentation
-Mindmaze is a game where your goal is to get out of a maze by first first finding a sphere to open a door and then espace through that door.
+Mindmaze est un jeu de labyrinthe en 3 dimensions du quel le joueur doit sortir après avoir récupéré une sphère. Le personnage est dirigé par les mouvements de la tête reconnus par la webcam.
